@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi I'm ray a 22 years old dude locate in khon kaen, Thailand<br>🌱 I’m currently learning Typescript and nextjs framework<br>⚡ Fun fact I'm a backend developer
+Hi I'm ray a 23 years old dude locate in khon kaen, Thailand<br>🌱 I’m currently learning Typescript and nextjs framework<br>⚡ Fun fact I'm a backend developer
 
 
 ## 🌐 Socials:
